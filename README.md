@@ -1,16 +1,19 @@
-## Hi there 👋
+Привет! 👋 Я Роберт
+Начинающий разработчик программного обеспечения
 
-<!--
-**Salimgareev-Robert/Salimgareev-Robert** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Обо мне
+- 💻 Изучаю программирование и веб-разработку.
+- 🚀 Создаю собственные проекты.
+- 🐧 Работаю с Linux и виртуальными машинами.
+- 🌐 Изучаю Git, GitHub, HTML, CSS и JavaScript.
+Мои технологии
+HTML5
+CSS3
+JavaScript
+C#
+Git
+Linux
 
-Here are some ideas to get you started:
+Моя цель
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Стать профессиональным разработчиком и создавать современные программные продукты.
